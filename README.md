@@ -12,6 +12,10 @@ L'éditeur se met à jour tout seul quand tu l'ouvres. Il faut Windows 10 ou 11 
 
 L'éditeur garde une copie de ta sauvegarde avant de la remplacer (dossier `Backups`). Garde quand même ta propre copie : il est fourni sans garantie.
 
+![Liste des Yo-kai](yokai-fr.png)
+
+![Onglet Équipe](team-fr.png)
+
 **English**
 
 Save editor for Yo-kai Watch 3 (3DS), modified version. Unofficial, not affiliated with Nintendo or Level-5.
@@ -23,6 +27,10 @@ Save editor for Yo-kai Watch 3 (3DS), modified version. Unofficial, not affiliat
 The editor updates itself when you open it. Windows 10 or 11 (64-bit) is required, and Internet access for the updates.
 
 A copy of your save is kept before it is replaced (`Backups` folder). Keep your own copy too: there is no warranty.
+
+![Yo-kai list](yokai-en.png)
+
+![Team tab](team-en.png)
 
 ---
 
