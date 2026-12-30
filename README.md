@@ -4,9 +4,9 @@
 
 Éditeur de sauvegardes pour Yo-kai Watch 3 et Yo-kai Watch Blasters (Peloton du chat rouge, Escadron du chien blanc, Brigade du lapin lunaire) sur 3DS, version modifiée. Programme non officiel, sans lien avec Nintendo ni Level-5.
 
-1. **[Télécharger l'éditeur](https://github.com/mathvaltax/yo-kai-watch-editor/raw/main/Yo-kai-Watch-Editor.zip)** (fichier zip).
+1. **[Télécharger l'éditeur](https://github.com/mathvaltax/yo-kai-watch-editor/raw/editeur/Yo-kai-Watch-Editor.zip)** (fichier zip).
 2. Décompresse-le dans un dossier à toi (pas dans « Program Files »).
-3. Lance `Yo-kai Editor 3.exe`. Pour l'avoir en français : Settings > Language.
+3. Lance `Yo-kai Editor.exe`. Pour l'avoir en français : Settings > Language.
 
 L'éditeur se met à jour tout seul quand tu l'ouvres. Il faut Windows 10 ou 11 (64 bits) et Internet pour les mises à jour.
 
@@ -20,9 +20,9 @@ L'éditeur garde une copie de ta sauvegarde quand tu l'ouvres et avant de la rem
 
 Save editor for Yo-kai Watch 3 and Yo-kai Watch Blasters (Red Cat Corps, White Dog Squad, Moon Rabbit Crew) on 3DS, modified version. Unofficial, not affiliated with Nintendo or Level-5.
 
-1. **[Download the editor](https://github.com/mathvaltax/yo-kai-watch-editor/raw/main/Yo-kai-Watch-Editor.zip)** (zip file).
+1. **[Download the editor](https://github.com/mathvaltax/yo-kai-watch-editor/raw/editeur/Yo-kai-Watch-Editor.zip)** (zip file).
 2. Extract it to a folder of your own (not "Program Files").
-3. Run `Yo-kai Editor 3.exe`.
+3. Run `Yo-kai Editor.exe`.
 
 The editor updates itself when you open it. Windows 10 or 11 (64-bit) is required, and Internet access for the updates.
 
