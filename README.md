@@ -4,7 +4,7 @@
 
 Éditeur de sauvegardes pour Yo-kai Watch 3 (3DS), version modifiée. Programme non officiel, sans lien avec Nintendo ni Level-5.
 
-1. Télécharge **`Yo-kai-Editor-3.zip`** dans la page [Releases](../../releases/latest).
+1. **[Télécharger l'éditeur](https://github.com/mathvaltax/yo-kai-editor-3/releases/latest/download/Yo-kai-Editor-3.zip)** (fichier zip).
 2. Décompresse-le dans un dossier à toi (pas dans « Program Files »).
 3. Lance `Yo-kai Editor 3.exe`. Pour l'avoir en français : Settings > Language.
 
@@ -16,7 +16,7 @@ L'éditeur garde une copie de ta sauvegarde avant de la remplacer (dossier `Back
 
 Save editor for Yo-kai Watch 3 (3DS), modified version. Unofficial, not affiliated with Nintendo or Level-5.
 
-1. Download **`Yo-kai-Editor-3.zip`** from the [Releases](../../releases/latest) page.
+1. **[Download the editor](https://github.com/mathvaltax/yo-kai-editor-3/releases/latest/download/Yo-kai-Editor-3.zip)** (zip file).
 2. Extract it to a folder of your own (not "Program Files").
 3. Run `Yo-kai Editor 3.exe`.
 
