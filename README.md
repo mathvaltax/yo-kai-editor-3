@@ -6,7 +6,7 @@
 
 1. **[Télécharger l'éditeur](https://github.com/mathvaltax/yo-kai-watch-editor/raw/editeur/Yo-kai-Watch-Editor.zip)** (fichier zip).
 2. Décompresse-le dans un dossier à toi (pas dans « Program Files »).
-3. Lance `Yo-kai Editor.exe`. Pour l'avoir en français : Settings > Language.
+3. Lance `Yo-kai Editor.exe`. Il s'ouvre dans la langue de Windows ; pour en changer : Paramètres > Langue.
 
 L'éditeur se met à jour tout seul quand tu l'ouvres. Il faut Windows 10 ou 11 (64 bits) et Internet pour les mises à jour.
 
@@ -22,7 +22,7 @@ Save editor for Yo-kai Watch 3 and Yo-kai Watch Blasters (Red Cat Corps, White D
 
 1. **[Download the editor](https://github.com/mathvaltax/yo-kai-watch-editor/raw/editeur/Yo-kai-Watch-Editor.zip)** (zip file).
 2. Extract it to a folder of your own (not "Program Files").
-3. Run `Yo-kai Editor.exe`.
+3. Run `Yo-kai Editor.exe`. It opens in the language of Windows; to change it: Settings > Language.
 
 The editor updates itself when you open it. Windows 10 or 11 (64-bit) is required, and Internet access for the updates.
 
